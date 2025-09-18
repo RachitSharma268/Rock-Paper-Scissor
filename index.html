@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="sign-box">
+            <div class="score">
+            <p>
+            Computer :
+            <span id="computer_Score" style="font-weight: bold; font-size: medium;">0</span>
+            </p>
+            <p>
+            You :
+            <span id="user_Score" style="font-weight: bold; font-size: medium">0</span>
+            </p>
+        </div>   
+            <div class="signs">
+                <div class="sign">
+                    <button class="rock" id="rock"><i class="fa-solid fa-hand-back-fist"></i></button>
+                </div>
+                <div class="sign">
+                    <button class="paper" id="paper"><i class="fa-solid fa-hand"></i></button>
+                </div>
+                <div class="sign">
+                    <button class="scissor" id="scissor"><i class="fa-solid fa-hand-scissors"></i></button>
+                </div>
+            </div>
+            <div class="choice" id="choice">
+                <p >You choose : <span id="user_chocie" style="font-weight: bold; font-size: medium;">nun</span></p>
+                <p >Computer choose : <span id="computer_chocie" style="font-weight: bold; font-size: medium;">nun</span></p>
+                <p id="result">result</p>
+
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

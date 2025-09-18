@@ -1,0 +1,75 @@
+html,body{
+    padding: 0;
+    margin: 0;
+    height: 100%;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(to bottom right, #FFD23F, #FF9A3D);
+}
+
+.signs{
+    margin-top: 90px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.sign-box {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 29rem;
+    width: 28rem;
+    background-color: white;
+    border-radius: 34px;
+}
+
+.score{
+    margin-left: 260px;
+    text-align: right;
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 6rem;
+    width: 6rem;
+    border-radius: 50px;
+    flex-wrap: wrap;
+    font-size: 50px;
+    cursor: pointer;
+    background-color: #FFD23F;
+    border: none;
+    transition: transfrom 0.2s;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.choice {
+    text-align: center;
+}  
+
+#result{
+    width: 180px;
+    padding: 10px 0;
+    margin: 30px auto;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    background-color: pink;
+    color: red;
+}
+
